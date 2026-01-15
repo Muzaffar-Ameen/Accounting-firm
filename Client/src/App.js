@@ -12,7 +12,7 @@ function App() {
   return (
     <>
       <BrowserRouter>
-        <Header title="Accounting professional" searchBar={true} />
+        <Header title="riveaccounting" searchBar={true} />
 
         <div className="main-content">
           <Routes>
