@@ -2,10 +2,10 @@ import React from "react";
 
 const Footer = () => {
   return (
-    <footer className="footer my-10 py-4 bg-dark text-white ">
+    <footer className="footer my-10 py-4 bg-dark text-white">
       <div className="footer-container" id="footer">
 
-        {/* NEW MERGED SECTION - Contact + Links */}
+        {/* Contact + Links */}
         <div className="footer-section">
           <div className="footer-content">
 
@@ -21,27 +21,42 @@ const Footer = () => {
             <div className="footer-links">
               <a href="#services">Services</a>
               <a href="#footer">About Us</a>
-              <a href="#">Home</a>
+              <a href="/">Home</a>
             </div>
-
           </div>
         </div>
 
-        {/* ⭐ SOCIAL LINKS SECTION (CENTERED) */}
+        {/* Social Links */}
         <div className="social-links">
-          <a href="https://www.facebook.com/muzaffar.sahi" target="_blank">
+          <a
+            href="https://www.facebook.com/muzaffar.sahi"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <i className="fab fa-facebook"></i>
           </a>
 
-          <a href="https://www.linkedin.com/in/muzaffar-ameen-0b5484284" target="_blank">
+          <a
+            href="https://www.linkedin.com/in/muzaffar-ameen-0b5484284"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <i className="fab fa-linkedin"></i>
           </a>
 
-          <a href="https://github.com/Muzaffar-Ameen/Muzaffar-Ameen" target="_blank">
+          <a
+            href="https://github.com/Muzaffar-Ameen"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <i className="fab fa-github"></i>
           </a>
 
-          <a href="https://wa.me/923474862915" target="_blank">
+          <a
+            href="https://wa.me/923474862915"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <i className="fab fa-whatsapp"></i>
           </a>
         </div>
@@ -50,7 +65,6 @@ const Footer = () => {
         <p className="footer-copy">
           © {new Date().getFullYear()} Accounting professional. All rights reserved.
         </p>
-
       </div>
     </footer>
   );
