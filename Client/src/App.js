@@ -12,7 +12,7 @@ function App() {
   return (
     <>
       <BrowserRouter>
-        <Header title="riveaccounting" searchBar={true} />
+        <Header title="riveaccounting" searchBar={false} />
 
         <div className="main-content">
           <Routes>

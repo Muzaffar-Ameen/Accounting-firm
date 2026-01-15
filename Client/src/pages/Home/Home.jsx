@@ -9,7 +9,7 @@ const HomePage = () => {
       {/* Hero Section */}
       <div className="hero-section">
         <div className="hero-content">
-          <h1>Professional Accounting Firm</h1>
+          <h1>Rive Accounting Firm</h1>
           <p>
             We are a highly-rated CPA firm serving businesses and individuals
             with expert tax, bookkeeping & advisory services.

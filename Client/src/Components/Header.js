@@ -1,56 +1,48 @@
 import React from "react";
 import { Link } from "react-router-dom";
 
-export default function Header(props) {
+export default function Header() {
   return (
-    <nav className="navbar navbar-expand-lg custom-navbar">
-      <div className="container-fluid ">
-        <Link className="navbar-brand" to="/">
-          {props.title}
+    <nav className="navbar navbar-expand-lg rive-navbar sticky-top">
+      <div className="container-fluid">
+
+        {/* LOGO + BRAND */}
+        <Link to="/" className="navbar-brand rive-brand">
+          <img
+            src="/logos/riveaccounting.png"
+            alt="Rive Accounting"
+            className="rive-logo"
+          />
+          <span className="rive-text">RIVEACCOUNTING</span>
         </Link>
+
+        {/* TOGGLER */}
         <button
           className="navbar-toggler"
           type="button"
           data-bs-toggle="collapse"
-          data-bs-target="#navbarSupportedContent"
-          aria-controls="navbarSupportedContent"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
+          data-bs-target="#riveNavbar"
         >
           <span className="navbar-toggler-icon"></span>
         </button>
-        <div className="collapse navbar-collapse " id="navbarSupportedContent">
-          <ul className="navbar-nav me-auto mb-2 mb-lg-0">
+
+        {/* NAV LINKS */}
+        <div className="collapse navbar-collapse" id="riveNavbar">
+          <ul className="navbar-nav ms-4">
             <li className="nav-item">
-              <Link className="nav-link active" aria-current="page" to="/">
-               Home
-              </Link>
+              <Link className="nav-link" to="/">Home</Link>
             </li>
+
             <li className="nav-item">
-             <a className="nav-link" href="#services">
-              Services
-            </a>
+              <a className="nav-link" href="#services">Services</a>
             </li>
-             <li className="nav-item">
-             <a className="nav-link" href="#footer">
-              About
-            </a>
+
+            <li className="nav-item">
+              <a className="nav-link" href="#footer">About</a>
             </li>
           </ul>
-          {props.searchBar ? (
-            <form className="d-flex" role="search">
-              <input
-                className="form-control me-2"
-                type="search"
-                placeholder="Search...."
-                aria-label="Search"
-              />
-              <button className="btn btn-outline-success" type="submit">
-                Search
-              </button>
-            </form>
-          ) : null}
         </div>
+
       </div>
     </nav>
   );

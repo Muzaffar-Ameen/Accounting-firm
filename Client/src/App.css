@@ -356,3 +356,147 @@ html {
   z-index: 9999;
   background: #212529;
 }
+
+
+
+/* ===== NAVBAR BASE ===== */
+.rive-navbar {
+  background-color: #e8e6ec;
+  border-bottom: 3px solid #3b82f6; /* light blue */
+  padding: 10px 24px;
+}
+
+/* ===== BRAND AREA ===== */
+.rive-brand {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+/* LOGO */
+.rive-logo {
+  height: 42px;
+  width: auto;
+  margin-right: 10px;
+}
+
+/* BRAND TEXT - LOGO GRADIENT */
+.rive-text {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  background: linear-gradient(
+    90deg,
+    #2563eb,  /* logo blue */
+    #3b82f6,  /* lighter blue */
+    #f97316,  /* orange */
+    #f59e0b   /* yellow */
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+
+/* ===== NAV LINKS ===== */
+.nav-link {
+  color: #1e3a8a !important;
+  font-weight: 500;
+  margin-right: 22px;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #f97316 !important; /* logo orange */
+}
+
+/* ===== TOGGLER ===== */
+.navbar-toggler {
+  border: 2px solid #1e3a8a;
+}
+
+.navbar-toggler-icon {
+  filter: invert(21%) sepia(58%) saturate(3200%) hue-rotate(210deg);
+}
+
+/* ==============================
+   FORCE NAV ITEM COLORS
+================================ */
+
+/* NORMAL STATE */
+.navbar .navbar-nav .nav-item .nav-link {
+  font-weight: 600;
+  color: #1e3a8a !important; /* deep logo blue */
+  margin-right: 22px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* HOVER STATE – LOGO GRADIENT */
+.navbar .navbar-nav .nav-item .nav-link:hover {
+  background: linear-gradient(
+    90deg,
+    #2563eb,  /* blue */
+    #3b82f6,
+    #f97316,  /* orange */
+    #f59e0b   /* yellow */
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ACTIVE STATE (Bootstrap .active) */
+.navbar .navbar-nav .nav-item .nav-link.active {
+  background: linear-gradient(
+    90deg,
+    #2563eb,
+    #3b82f6,
+    #f97316,
+    #f59e0b
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+
+
+
+/* ===============================
+   RESPONSIVENESS
+================================ */
+
+/* TABLET */
+@media (max-width: 992px) {
+  .rive-text {
+    font-size: 20px;
+  }
+
+  .nav-link {
+    margin-right: 12px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+  .rive-navbar {
+    padding: 8px 16px;
+  }
+
+  .rive-logo {
+    height: 34px;
+  }
+
+  .rive-text {
+    font-size: 18px;
+  }
+
+  .nav-link {
+    padding: 10px 0;
+  }
+}
